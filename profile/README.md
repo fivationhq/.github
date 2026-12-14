@@ -17,6 +17,7 @@ We help teams innovate and adopt AI: innovation strategy, digital transformation
 - **[Asgard](https://fivation.com/)**: turn a rough business idea into a clear plan and pitch, in 8 guided steps. Free public beta.
 - **[Innovation Guide](https://fivation.com/)**: 36 innovation methods across an 8-stage journey. Free, no account needed.
 - **Books**: [AI in Healthcare](https://aiinhealthcarebook.com/), [Build Without Asking](https://buildwithoutasking.com/) and [False Modularity](https://www.amazon.se/dp/915317562X).
+- **[One Stubborn Detail](https://www.youtube.com/@OneStubbornDetail)** on YouTube: short, fact-checked true stories about the gap between the plan and what actually got built, drawn from the books.
 
 ### Contact
 
