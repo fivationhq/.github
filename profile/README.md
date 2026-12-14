@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/fivationhq/.github/main/profile/fivation-mark.png" alt="Fivation logo" width="64" />
+
 ## Fivation AB
 
 We help teams innovate and adopt AI: innovation strategy, digital transformation and hands-on AI training, from Stockholm, Sweden. We also build the tools we use in that work, and open-source them when they're useful to others.
